@@ -67,7 +67,7 @@ const lightbox = document.getElementById('lightbox');
 const lightboxImg = document.getElementById('lightbox-img');
 const lightboxClose = document.getElementById('lightbox-close');
 
-document.querySelectorAll('.gallery-item').forEach((btn) => {
+document.querySelectorAll('.gallery-item, .studio-img-btn').forEach((btn) => {
   btn.addEventListener('click', () => {
     const src = btn.dataset.full;
     const alt = btn.querySelector('img')?.alt || '';
